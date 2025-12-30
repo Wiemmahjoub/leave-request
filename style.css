@@ -1,0 +1,8 @@
+body {
+    background: linear-gradient(60deg, #f7c8ff, #ffcb92, #fdff92, #c8ffc4, #92d3ff, #d3c8ff);
+    background-size: 200% 200%;
+    animation: gradient 5s ease infinite;
+    height: 100vh;
+    margin: 0;
+
+}
